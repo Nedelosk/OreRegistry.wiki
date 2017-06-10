@@ -1,6 +1,3 @@
-# Welcome to the OR developer wiki!
-Reference this wiki for overall direction, and use the JavaDocs in the API for details.
-
 ## Set up your Gradle build script
 
 You can integrate and automatically download OR for your mod project using Gradle.  
@@ -21,9 +18,9 @@ repositories {
 
 dependencies {
   // compile against the OR API
-  deobfCompile "mezz.jei:jei_${mc_version}:${or_version}:api"
+  deobfCompile "oreregistry:oreregistry_${mc_version}:${or_version}:api"
   // at runtime, use the full OR jar
-  runtime "mezz.jei:jei_${mc_version}:${or_version}"
+  runtime "oreregistry:oreregistry_${mc_version}:${or_version}"
 }
 ```
 >Note that this `repositories` section belongs outside the `buildscript` area, do not edit anything inside `buildscript`.
