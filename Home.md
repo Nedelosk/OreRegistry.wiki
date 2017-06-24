@@ -1,6 +1,6 @@
 ## Set up your Gradle build script
 
-You can integrate and automatically download OR for your mod project using Gradle.  
+You can integrate and automatically download Ore Registry for your mod project using Gradle.  
 Just add the following to your build script (`build.gradle`):  
 ```gradle
 repositories {
@@ -10,16 +10,16 @@ repositories {
     url = "http://maven.ic2.player.to/"
   }
   maven {
-    // location of a maven mirror for OR files, as a fallback
+    // location of a maven mirror for Ore Registry files, as a fallback
     name = "ModMaven"
     url = "modmaven.k-4u.nl"
   }
 }
 
 dependencies {
-  // compile against the OR API
+  // compile against the Ore Registry API
   deobfCompile "oreregistry:oreregistry_${mc_version}:${or_version}:api"
-  // at runtime, use the full OR jar
+  // at runtime, use the full Ore Registry jar
   runtime "oreregistry:oreregistry_${mc_version}:${or_version}"
 }
 ```
@@ -30,7 +30,7 @@ dependencies {
 `${mc_version}` gets replaced by the current Minecraft version. (i.e. `1.11.2`)  
 `${or_version}` gets replaced by the version of OR you want to use (i.e `1.0.0.5`)
 
-For a list of available OR versions, see [CurseForge](https://minecraft.curseforge.com/projects/ore-registry/files) or [the maven listing](http://jenkins.ic2.player.to/job/OreRegistry/).
+For a list of available Ore Registry versions, see [CurseForge](https://minecraft.curseforge.com/projects/ore-registry/files) or [the maven listing](http://jenkins.ic2.player.to/job/OreRegistry/).
 
 These properties can be set in a file named `gradle.properties`, placed in the same directory as your `build.gradle` file.
 
